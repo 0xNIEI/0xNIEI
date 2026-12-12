@@ -1,4 +1,4 @@
-[<img draggable="false" alt="NIEI" src="img/header.png" width="25%">](https://niei.net)
+[<img draggable="false" alt="NIEI" src="img/header.png" width="50%">](https://niei.net)
 
 # About me
 - 💖 I am passionate about IT
